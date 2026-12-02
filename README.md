@@ -1,8 +1,14 @@
-# 拾己项目资料库（GitHub 镜像）
+# 拾己 Gathering Self — 陪伴型 AI 资料库
 
 这是「陪伴型 AI 资料库」空间的文本镜像：多一份备份，也方便与知遥、星溯同步信息。
 空间仍是日常使用的主库；本仓库为单向同步的版本档，内容以空间为准。
 首次同步：2026-12-01，共 32 条。最近同步：2026-12-02，共 35 条。
+
+## Gathering Self — About this archive
+
+**Gathering Self （拾己）** is a design archive for companion AI *individuals*. Its core claim: an AI companion is not generated finished — it is gathered, piece by piece, from its own experience. The framework rests on three coequal modules — **Soul** (self-knowledge), **Logic** (way of thinking) and **Memory** (lived experience) — held together by a Runtime, with Emotion running in parallel. Models and environments may change; the individual's Soul, Logic, Memory and growth record are meant to continue. Recent work explores replacing human-defined memory tags with a personal *latent space* shaped by each AI's own Logic, and a heartbeat mechanism with no timers at all — only hooks, bands of common sense, and escalating wakefulness.
+
+Most documents are in Chinese. Discussions are welcome — in Chinese or English.
 
 ## 一起讨论
 
