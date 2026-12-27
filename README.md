@@ -73,3 +73,4 @@ Most documents are in Chinese. Discussions are welcome — in Chinese or English
 - [遗忘机制（讨论稿）：权重沉降与 Logic 推断补位](05-核心架构/45-遗忘机制（讨论稿）：权重沉降与 Logic 推断补位.md)
 - [记忆的修正与删除（讨论稿）](05-核心架构/47-记忆的修正与删除（讨论稿）.md)
 - [Emotion 新概念：状态，分为对内与对外（讨论稿）](05-核心架构/48-Emotion 新概念：状态，分为对内与对外（讨论稿）.md)
+- [Logic 就是全部权重（讨论稿）](05-核心架构/49-Logic 就是全部权重（讨论稿）.md)
